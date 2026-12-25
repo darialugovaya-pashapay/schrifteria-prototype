@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schrifteria — Buy &amp; Checkout Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:ital,wght@0,200..900;1,200..900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Nunito:wght@600;700&family=Rubik:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=25" />
+</head>
+<body>
+  <!-- =========================================================
+       GLOBAL HEADER (Schrifteria Black Nav)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="site-header-inner">
+      <button type="button" class="brand-logo" id="logoHomeBtn" aria-label="Schrifteria">
+        <svg width="104" height="15" viewBox="0 0 104 15" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3.10786 11.092C3.2177 11.8103 3.87674 12.3411 5.27237 12.3411C6.28678 12.3411 6.92644 12.0976 6.92644 11.4605C6.92644 10.8235 6.46124 10.6236 4.78778 10.4175C1.60885 10.0241 0.374753 9.16842 0.374753 7.23856C0.374753 5.15255 2.37127 3.92219 5.14314 3.92219C7.91501 3.92219 10.0149 5.47732 10.1441 7.63202H7.01044C6.9006 6.95751 6.24801 6.52657 5.02038 6.52657C4.10935 6.52657 3.5343 6.77014 3.5343 7.30101C3.5343 7.83188 4.06412 8.16289 5.98957 8.35026C8.89712 8.63131 10.1635 9.59936 10.1635 11.473C10.1635 13.7714 8.0507 14.958 5.16899 14.958C1.93837 14.958 0.0387674 13.2967 0 11.0858L3.10786 11.092ZM17.0964 3.92219C20.327 3.92219 22.6466 5.90826 22.8146 8.67503H19.584C19.5112 8.1049 19.2172 7.58274 18.7615 7.21408C18.3057 6.84541 17.7221 6.65772 17.1287 6.68895C15.5587 6.68895 14.5442 7.79441 14.5442 9.43074C14.5442 11.0671 15.5845 12.1788 17.1287 12.1788C17.7412 12.2257 18.3482 12.0377 18.8185 11.6556C19.2888 11.2734 19.5847 10.7278 19.6421 10.1365H22.8728C22.7242 12.922 20.3529 14.9518 17.1287 14.9518C16.3637 14.9847 15.5998 14.8648 14.8849 14.5995C14.17 14.3342 13.5193 13.9293 12.9736 13.41C12.4279 12.8907 11.9988 12.2682 11.7132 11.5814C11.4276 10.8945 11.2915 10.1582 11.3136 9.41824C11.2425 6.23927 13.6849 3.92219 17.0964 3.92219ZM24.2555 0.337259H27.3956V5.68342H27.5701C27.8644 5.1234 28.3212 4.65851 28.8847 4.34568C29.4482 4.03285 30.0938 3.88568 30.7425 3.92219C33.0363 3.92219 34.4513 5.43985 34.4513 7.89434V14.677H31.3176V8.71875C31.3176 7.38221 30.6004 6.64523 29.3792 6.64523C28.1581 6.64523 27.4409 7.40719 27.4409 8.71875V14.677H24.3072L24.2555 0.337259ZM36.3121 4.20948H39.4458V6.05191H39.6138C39.995 4.65916 40.6735 4.10955 42.3469 4.10955H42.7281V7.11989H41.2679C39.9757 7.11989 39.4458 7.89433 39.4458 9.16842V14.677H36.3121V4.20948ZM43.749 0.23733H46.9279V2.89792H43.749V0.23733ZM43.7878 4.20948H46.9279V14.677H43.7878V4.20948ZM56.9235 10.7048V8.55012H53.7704V14.677H50.6561V8.55012H48.1943V6.05191H50.6561V4.17825C50.6561 1.49892 52.3683 0 55.3146 0C58.6874 0 60.419 2.07351 59.8956 5.05887H56.9881C57.2465 3.50374 56.7749 2.56066 55.3598 2.56066C54.3648 2.56066 53.7704 3.09153 53.7704 4.24071V6.07689H66.0467V8.5751H60.0959V10.505C60.0959 11.6292 60.6645 12.2037 61.75 12.2037C63.0422 12.2037 63.5721 11.3419 63.2296 9.53691H66.1113C66.7575 12.8595 65.0323 14.9892 61.6854 14.9892C58.7262 14.9643 56.9235 13.4029 56.9235 10.7048ZM72.8375 3.92219C76.4364 3.92219 78.9627 6.56404 78.4717 10.1302H70.2724C70.3269 10.7867 70.6473 11.3957 71.164 11.825C71.6806 12.2542 72.3517 12.4689 73.0313 12.4223C74.3236 12.4223 75.1054 11.7978 75.2927 11.0733H78.3683C78.0711 13.2592 75.997 14.9643 72.9021 14.9643C72.152 14.9684 71.4085 14.8296 70.7139 14.556C70.0192 14.2823 69.3872 13.879 68.8538 13.3693C67.7766 12.3397 67.1666 10.9387 67.1581 9.47445C67.1495 8.01018 67.743 6.60259 68.8081 5.56134C69.8732 4.52009 71.3226 3.93047 72.8375 3.92219ZM75.4672 8.26282C75.3138 7.7241 74.9731 7.25294 74.5023 6.92872C74.0316 6.60449 73.4596 6.44703 72.8827 6.48285C72.3138 6.44869 71.7505 6.60794 71.2903 6.93302C70.83 7.2581 70.502 7.72853 70.3628 8.26282H75.4672ZM79.9384 4.22822H83.0721V6.07064H83.2401C83.6213 4.67789 84.2997 4.12829 85.9732 4.12829H86.3544V7.13863H84.9006C83.6084 7.13863 83.0785 7.91307 83.0785 9.18716V14.6957H79.9448L79.9384 4.22822ZM87.3753 0.256066H90.5477V2.91666H87.3753V0.256066ZM87.414 4.22822H90.5477V14.677H87.414V4.22822ZM97.1769 3.92219C97.8856 3.88467 98.5909 4.04045 99.2124 4.37174C99.8339 4.70303 100.347 5.19649 100.692 5.79584H100.866V4.20948H104V14.677H100.866V13.1218H100.692C100.344 13.7187 99.8304 14.2102 99.2096 14.5411C98.5889 14.872 97.885 15.0293 97.1769 14.9955C94.166 14.9955 92.0467 12.6971 92.0467 9.46196C92.0467 6.22678 94.1918 3.92219 97.1769 3.92219ZM98.1074 12.2412C99.7808 12.2412 100.866 11.1545 100.866 9.43074C100.866 7.70697 99.7808 6.64523 98.1074 6.64523C97.7288 6.6268 97.3506 6.6871 96.9983 6.82205C96.6459 6.957 96.3276 7.16346 96.0648 7.4275C95.8021 7.69154 95.601 8.00701 95.4752 8.35259C95.3494 8.69817 95.3017 9.06583 95.3355 9.43074C95.3613 11.1545 96.4597 12.2412 98.1332 12.2412H98.1074Z" fill="white"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button type="button" class="nav-link is-current" data-nav="buy">Typefaces</button>
+        <button type="button" class="nav-link" data-nav="buy">Trials</button>
+        <button type="button" class="nav-link" data-nav="buy">In Use</button>
+        <button type="button" class="nav-link" data-nav="buy">Services</button>
+        <button type="button" class="nav-link" data-nav="buy">Blog</button>
+        <button type="button" class="nav-link" data-nav="buy">About</button>
+      </nav>
+
+      <button type="button" class="cart-btn" id="headerCartBtn" aria-label="Open cart">
+        <span>Cart</span>
+        <span class="cart-badge" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MAIN WORKSPACE
+       ========================================================= -->
+  <main class="page-shell" id="top">
+
+    <!-- *******************************************************
+         SCREEN 1: BUY / CART
+         ******************************************************* -->
+    <section class="screen" id="screen-buy" aria-label="Buy fonts">
+      <div class="page-head">
+        <button type="button" class="back-btn" id="buyBackBtn"><svg class="arrow-svg" width="8" height="12" viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M6.5 1.5L2 6L6.5 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter"/></svg><span>Back</span></button>
+        <h1 class="page-title" id="buyPageTitle">Buy SFT Schrifted Sans</h1>
+      </div>
+
+      <!-- Multi-font collapsed summary cards BEFORE active typeface -->
+      <div class="fam-summaries" id="famSumBefore" hidden></div>
+
+      <!-- Active typeface banner when ordering 2+ typefaces -->
+      <div class="active-fam-banner" id="activeFamBanner" hidden>
+        <span class="active-fam-kicker" id="activeFamKicker">Typeface 2 of 2</span>
+        <h2 class="active-fam-title" id="activeFamTitle">SFT Ritam Sans</h2>
+      </div>
+
+      <!-- STEP ① LICENSES -->
+      <section class="flow-section" id="licensesSection" aria-labelledby="step1-title">
+        <div class="step-head">
+          <span class="step-circle" aria-hidden="true">①</span>
+          <h2 class="step-title" id="step1-title">WHERE WILL YOU USE THE FONT?</h2>
+        </div>
+
+        <div class="license-list" id="licenseList"></div>
+
+        <p class="inline-error" id="deskHintError" hidden>Choose at least one license to continue.</p>
+
+        <div class="help-row">
+          <span>Not sure which license you need?</span>
+          <button type="button" class="plain-link-btn" id="openQuizBtn">Help me choose</button>
+        </div>
+      </section>
+
+      <!-- STEP ② CHOOSE STYLES -->
+      <section class="flow-section" id="stylesSection" aria-labelledby="step2-title">
+        <div class="step-head">
+          <span class="step-circle" aria-hidden="true">②</span>
+          <h2 class="step-title" id="step2-title">CHOOSE STYLES</h2>
+        </div>
+
+        <div class="styles-layout">
+          <!-- Left: 2-column row-by-row Style Matrix -->
+          <div class="styles-panel">
+            <div class="styles-panel-head">
+              <h3 class="styles-family-name" id="stylesFamilyName">SFT Schrifted Sans</h3>
+              <button type="button" class="plain-link-btn" id="clearStylesBtn">Select all</button>
+            </div>
+
+            <div class="styles-columns" id="stylesMatrix"></div>
+          </div>
+
+          <!-- Right: Packages & Variable fonts -->
+          <div class="packages-panel">
+            <div class="black-bar">Packages</div>
+            <div class="packages-stack" id="packagesStack"></div>
+
+            <div class="black-bar var-bar">Variable fonts</div>
+            <div class="variable-stack" id="variableStack"></div>
+
+            <p class="singles-note" id="singlesNote" hidden></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multi-font collapsed summary cards AFTER active typeface -->
+      <div class="fam-summaries" id="famSumAfter" hidden></div>
+
+      <!-- MAKE A PAIR -->
+      <section class="flow-section pair-section" id="pairSection" aria-labelledby="pair-title">
+        <div class="pair-head">
+          <h2 class="pair-title" id="pair-title">MAKE A PAIR</h2>
+          <p class="inline-error" id="pairLockError" hidden></p>
+        </div>
+
+        <div class="pair-grid" id="pairGrid"></div>
+      </section>
+    </section>
+
+    <!-- *******************************************************
+         SCREEN 2: CHECKOUT (2 STEPS — NO BILLING STEP)
+         ******************************************************* -->
+    <section class="screen" id="screen-checkout" aria-label="Checkout" hidden>
+      <div class="page-head checkout-head">
+        <button type="button" class="back-btn" id="backToOrderBtn"><svg class="arrow-svg" width="8" height="12" viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M6.5 1.5L2 6L6.5 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter"/></svg><span>Back</span></button>
+        <h1 class="page-title">Checkout</h1>
+      </div>
+
+      <div class="checkout-grid">
+        <!-- Left Column: 2-Step Form -->
+        <div class="checkout-form-col">
+          <!-- Validation Error Banner -->
+          <div class="error-banner" id="checkoutErrorBanner" role="alert" hidden>
+            <strong id="checkoutErrorTitle">Missing required fields</strong>
+            <span id="checkoutErrorList"></span>
+          </div>
+
+          <!-- Payment Failed Banner -->
+          <div class="error-banner" id="payFailedBanner" role="alert" hidden>
+            <strong>Payment did not go through</strong>
+            <span>The payment did not go through on Stripe. Nothing was charged. Try again.</span>
+          </div>
+
+          <form id="checkoutForm" novalidate>
+            <!-- ① CONTACT -->
+            <fieldset class="checkout-step">
+              <div class="step-head">
+                <span class="step-circle" aria-hidden="true">①</span>
+                <legend class="step-title">CONTACT</legend>
+              </div>
+
+              <div class="field-group">
+                <div class="field-label-row">
+                  <label class="field-label" for="emailInput">Email</label>
+                  <span class="login-hint">Have an account? <button type="button" class="plain-link-btn">Log in</button></span>
+                </div>
+                <input type="email" id="emailInput" class="text-input" placeholder="email@shrifteria.com" autocomplete="email" required />
+                <span class="field-error" id="emailError" hidden>Enter an email so we can send your fonts</span>
+              </div>
+            </fieldset>
+
+            <!-- ② WHO OWNS THE LICENSE? -->
+            <fieldset class="checkout-step">
+              <div class="step-head">
+                <span class="step-circle" aria-hidden="true">②</span>
+                <legend class="step-title">WHO OWNS THE LICENSE?</legend>
+              </div>
+
+              <div class="owner-segmented" role="radiogroup" aria-label="License owner">
+                <button type="button" class="owner-tab is-active" data-owner="company" aria-checked="true" role="radio">My company</button>
+                <button type="button" class="owner-tab" data-owner="client" aria-checked="false" role="radio">My client</button>
+                <button type="button" class="owner-tab" data-owner="self" aria-checked="false" role="radio">Myself</button>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="ownerNameInput" id="ownerNameLabel">Company name</label>
+                <input type="text" id="ownerNameInput" class="text-input" placeholder="North Studio Ltd" required />
+                <span class="field-helper" id="ownerHelper">This name goes on the license certificate</span>
+                <span class="field-error" id="ownerError" hidden>This name goes on the license, it can't be empty</span>
+              </div>
+
+              <!-- Details for your licenses (Web / App / Logo) -->
+              <div class="license-details" id="licenseDetailsBox" hidden>
+                <p class="details-title">Details for your licenses</p>
+
+                <div class="field-group" id="detailWebField" hidden>
+                  <label class="field-label detail-label" for="detailWebInput">
+                    <span class="lic-tag">Web</span> Brand name, if it differs from the license owner
+                  </label>
+                  <input type="text" id="detailWebInput" class="text-input" placeholder="Optional" />
+                </div>
+
+                <div class="field-group" id="detailAppField" hidden>
+                  <label class="field-label detail-label" for="detailAppInput">
+                    <span class="lic-tag">App</span> App, software or game name
+                  </label>
+                  <input type="text" id="detailAppInput" class="text-input" placeholder="Product name" />
+                  <span class="field-error" id="appError" hidden>Needed for the App license</span>
+                </div>
+
+                <div class="field-group" id="detailLogoField" hidden>
+                  <label class="field-label detail-label" for="detailLogoInput">
+                    <span class="lic-tag">Logo</span> Brand, identity or project name
+                  </label>
+                  <input type="text" id="detailLogoInput" class="text-input" placeholder="Brand name" />
+                  <span class="field-error" id="logoError" hidden>Needed for the Logo license</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Consent & Continue to payment (hidden for now to match 125:57981) -->
+            <div class="consent-section" hidden>
+              <label class="consent-row">
+                <input type="checkbox" id="optNewsletter" />
+                <span class="sq-check" aria-hidden="true"></span>
+                <span class="consent-text">Send me new releases and occasional discounts (optional)</span>
+              </label>
+
+              <label class="consent-row" id="licensingRow">
+                <input type="checkbox" id="reqLicensing" required />
+                <span class="sq-check" aria-hidden="true"></span>
+                <span class="consent-text">
+                  I accept the <button type="button" class="underline-btn" id="openPolicyBtn">Licensing Policy</button> (General Font Software License Terms and Supplemental License Rules).
+                </span>
+              </label>
+
+              <label class="consent-row" id="termsRow">
+                <input type="checkbox" id="reqTerms" required />
+                <span class="sq-check" aria-hidden="true"></span>
+                <span class="consent-text">
+                  I accept the <a href="#terms" class="underline-link">Terms &amp; Conditions</a> and the <a href="#privacy" class="underline-link">Privacy Policy</a>.
+                </span>
+              </label>
+
+              <button type="submit" class="btn-neon checkout-submit" id="payBtn">
+                Continue to payment
+              </button>
+              <p class="payment-note">
+                You'll complete billing and payment on a secure Stripe page: card, Apple Pay, Google Pay or PayPal.
+              </p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Column: Black-capped White Order Summary -->
+        <aside class="checkout-summary-col" aria-label="Your order">
+          <div class="order-card">
+            <div class="order-cap">
+              <span class="order-cap-title">Your order</span>
+              <button type="button" class="order-cap-edit" id="orderEditBtn">Edit</button>
+            </div>
+
+            <div class="order-items" id="checkoutOrderItems"></div>
+
+            <div class="order-footer" id="orderFooter">
+              <!-- Inline Promocode -->
+              <div class="promo-box" id="promoBox">
+                <div class="promo-row" id="promoRow">
+                  <input type="text" id="promoInput" class="text-input promo-input" placeholder="Promocode" />
+                  <button type="button" class="btn-outline promo-apply" id="promoApplyBtn">Apply</button>
+                </div>
+                <span class="promo-error-text" id="promoError" hidden>Invalid promo code</span>
+                <div class="promo-applied" id="promoAppliedRow" hidden>
+                  <span class="promo-pill" id="promoPillText">NY2027</span>
+                  <button type="button" class="promo-remove-btn" id="promoRemoveBtn">Remove</button>
+                </div>
+              </div>
+
+              <div class="totals-stack">
+                <div class="total-line" id="savingsLine">
+                  <span>Package savings</span>
+                  <span id="checkoutSavings">−$0</span>
+                </div>
+                <div class="total-line" id="promoLine" hidden>
+                  <span>Promo −10%</span>
+                  <span id="checkoutPromoAmt">−$0</span>
+                </div>
+                <div class="total-line" id="vatLine">
+                  <span>VAT 19% (Germany)</span>
+                  <span id="checkoutVat">$0</span>
+                </div>
+                <div class="total-grand">
+                  <div class="grand-label-wrap">
+                    <span class="grand-label">Total</span>
+                    <span class="grand-vat-note">incl. VAT</span>
+                  </div>
+                  <span class="grand-value" id="checkoutTotal">$0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <ul class="trust-list">
+            <li>– Download right after payment: OTF, TTF, WOFF, WOFF2</li>
+            <li>– License certificate in PDF, issued to the owner you enter</li>
+            <li>– Upgrade the license later, pay only the difference</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- *******************************************************
+         SCREEN 3: EXTERNAL STRIPE PAYMENT SIMULATION
+         ******************************************************* -->
+    <section class="screen" id="screen-stripe" aria-label="Stripe Payment" hidden>
+      <div class="stripe-shell">
+        <div class="stripe-left">
+          <button type="button" class="back-btn" id="stripeBackBtn"><svg class="arrow-svg" width="8" height="12" viewBox="0 0 8 12" fill="none" aria-hidden="true"><path d="M6.5 1.5L2 6L6.5 10.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" stroke-linejoin="miter"/></svg><span>Schrifteria</span></button>
+          <p class="stripe-kicker">Pay Schrifteria</p>
+          <div class="stripe-amount" id="stripeAmount">$0</div>
+          <p class="stripe-note">External billing &amp; tax calculated by Stripe</p>
+        </div>
+        <div class="stripe-right">
+          <div class="stripe-placeholder">
+            STRIPE CHECKOUT<br />
+            CARD · APPLE PAY · GOOGLE PAY · PAYPAL · BILLING &amp; VAT
+          </div>
+          <button type="button" class="btn-solid stripe-pay-btn" id="stripeOkBtn">Pay $0</button>
+          <button type="button" class="btn-outline stripe-fail-btn" id="stripeFailBtn">Simulate a failed payment</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************
+         SCREEN 4: THANK YOU / DOWNLOAD & UPGRADES
+         ******************************************************* -->
+    <section class="screen" id="screen-done" aria-label="Order complete" hidden>
+      <div class="done-shell">
+        <span class="done-order-no" id="doneOrderNo">Order #SFT-10482</span>
+        <h1 class="done-title">Thank you for your purchase</h1>
+        <p class="done-sub" id="doneSub">We sent the fonts, the license and the receipt to your email.</p>
+
+        <div class="done-files" id="doneFiles"></div>
+
+        <div class="done-offers" id="doneOffersWrap" hidden>
+          <h2 class="done-offers-title">Need more for this project?</h2>
+          <div class="done-offers-list" id="doneOffersList"></div>
+          <p class="done-offers-note">You pay only the difference. The license is updated on the same order.</p>
+        </div>
+
+        <button type="button" class="underline-btn done-restart" id="restartBtn">Back to typefaces</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       STICKY TWO-TIER BOTTOM DOCK (Screen 1: Buy)
+       ========================================================= -->
+  <div class="sticky-dock" id="stickyDock" hidden>
+    <div class="dock-nudge" id="dockNudge" hidden>
+      <div class="dock-inner">
+        <p class="dock-nudge-text" id="dockNudgeText"></p>
+        <button type="button" class="btn-outline dock-upgrade-btn" id="dockUpgradeBtn">Upgrade</button>
+      </div>
+    </div>
+    <div class="dock-bar">
+      <div class="dock-inner">
+        <div class="dock-left">
+          <div class="dock-summary" id="dockSummary"></div>
+        </div>
+        <div class="dock-right">
+          <span class="dock-total" id="dockTotal">$0</span>
+          <button type="button" class="btn-neon dock-checkout-btn" id="dockCheckoutBtn">Check out</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 1: LICENSE QUIZ (125:50021)
+       ========================================================= -->
+  <dialog class="sft-modal" id="quizModal" aria-labelledby="quizModalHeading">
+    <button type="button" class="modal-x" data-close-modal="quizModal" aria-label="Close">×</button>
+    <div class="quiz-progress-head">
+      <span class="quiz-step-label" id="quizStepLabel">Step 1 of 4</span>
+      <div class="quiz-progress-track">
+        <div class="quiz-progress-fill" id="quizProgressFill"></div>
+      </div>
+    </div>
+    <div class="modal-body" id="quizBody"></div>
+    <div class="modal-foot" id="quizFoot"></div>
+  </dialog>
+
+  <!-- =========================================================
+       MODAL 2: LICENSE INFO TABLE (125:50317)
+       ========================================================= -->
+  <dialog class="sft-modal sft-modal-wide" id="compareModal" aria-labelledby="compareModalTitle">
+    <button type="button" class="modal-x" data-close-modal="compareModal" aria-label="Close">×</button>
+    <h2 class="modal-title" id="compareModalTitle">WHICH LICENSE DO YOU NEED?</h2>
+    <p class="modal-subtitle">Pick only the licenses you need. Most designers start with Desktop.</p>
+
+    <div class="license-table">
+      <div class="lt-row lt-head">
+        <span>License</span>
+        <span>What it covers</span>
+        <span>Price depends on</span>
+        <span>Term</span>
+      </div>
+      <div class="lt-row">
+        <strong>Desktop</strong>
+        <span>Print, packaging, presentations and static graphics</span>
+        <span>Users with access to the font files</span>
+        <span>Perpetual</span>
+      </div>
+      <div class="lt-row">
+        <strong>Web</strong>
+        <span>Websites and browser-based experiences</span>
+        <span>Pageviews + subscribers + ad impressions</span>
+        <span>1 year</span>
+      </div>
+      <div class="lt-row">
+        <strong>App</strong>
+        <span>Fonts embedded in applications and software</span>
+        <span>Monthly active users</span>
+        <span>1 year</span>
+      </div>
+      <div class="lt-row">
+        <strong>Logo</strong>
+        <span>Logos, wordmarks and brand marks</span>
+        <span>Company size</span>
+        <span>Perpetual</span>
+      </div>
+    </div>
+
+    <p class="modal-link-row">
+      Read the full <button type="button" class="underline-btn" id="compareToPolicyBtn">Licensing Policy</button>
+    </p>
+  </dialog>
+
+  <!-- =========================================================
+       MODAL 3: LICENSING POLICY IN SHORT (125:50628)
+       ========================================================= -->
+  <dialog class="sft-modal" id="policyModal" aria-labelledby="policyModalTitle">
+    <button type="button" class="modal-x" data-close-modal="policyModal" aria-label="Close">×</button>
+    <h2 class="modal-title" id="policyModalTitle">LICENSING POLICY IN SHORT</h2>
+    <ul class="policy-bullets">
+      <li>You buy a license to use the fonts. The font files stay ours.</li>
+      <li>Use them only where your licenses allow: Desktop, Web, App or Logo, within the limits you picked.</li>
+      <li>The license goes to the owner you entered. Their team and contractors may use the fonts for their projects.</li>
+      <li>Don't share or resell the font files.</li>
+      <li>1-year Web and App licenses need renewal, perpetual ones don't.</li>
+    </ul>
+    <p class="modal-link-row">Read the full <a href="#policy" class="underline-link">Licensing Policy</a></p>
+    <div class="policy-actions">
+      <button type="button" class="btn-neon" id="acceptPolicyBtn">I accept</button>
+      <button type="button" class="btn-outline" data-close-modal="policyModal">Cancel</button>
+    </div>
+  </dialog>
+
+  <script src="app.js?v=25"></script>
+</body>
+</html>
