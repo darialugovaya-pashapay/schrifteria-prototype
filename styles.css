@@ -1,4 +1,53 @@
 /* ==========================================================================
+   WEB FONTS (Bundled SFT Families for GitHub Pages / Public Sharing)
+   ========================================================================== */
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-ExtraLight.ttf') format('truetype'); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Light.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-DemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-ExtraBold.ttf') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Black.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
+
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-ExLightItalic.ttf') format('truetype'); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-LightItalic.ttf') format('truetype'); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-MediumItalic.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-DemiBoldItalic.ttf') format('truetype'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-ExBoldItalic.ttf') format('truetype'); font-weight: 800; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans'; src: url('./fonts/SFTSchriftedSans-BlackItalic.ttf') format('truetype'); font-weight: 900; font-style: italic; font-display: swap; }
+
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompExtraLight.ttf') format('truetype'); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompLight.ttf') format('truetype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompRegular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompMedium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompDemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompBold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompExtraBold.ttf') format('truetype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompBlack.ttf') format('truetype'); font-weight: 900; font-style: normal; font-display: swap; }
+
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompExLightIt.ttf') format('truetype'); font-weight: 200; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompLightIt.ttf') format('truetype'); font-weight: 300; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompItalic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompMediumIt.ttf') format('truetype'); font-weight: 500; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompDemiBoldIt.ttf') format('truetype'); font-weight: 600; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompBoldIt.ttf') format('truetype'); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompExtraBoldIt.ttf') format('truetype'); font-weight: 800; font-style: italic; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Sans Compact'; src: url('./fonts/SFTSchriftedSans-CompBlackIt.ttf') format('truetype'); font-weight: 900; font-style: italic; font-display: swap; }
+
+@font-face { font-family: 'SFT Schrifted Serif T'; src: url('./fonts/SFTSchriftedSerifText-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Serif T'; src: url('./fonts/SFTSchriftedSerifText-Medium.ttf') format('truetype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Serif D'; src: url('./fonts/SFTSchriftedSerifDisplay-DemiBold.ttf') format('truetype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Schrifted Serif D'; src: url('./fonts/SFTSchriftedSerifDisplay-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+
+@font-face { font-family: 'SFT Ritam Sans TRIAL'; src: url('./fonts/SFT-Ritam-Sans-TRIAL-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Ritam Sans TRIAL'; src: url('./fonts/SFT-Ritam-Sans-TRIAL-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Sushka TRIAL'; src: url('./fonts/SFTSushkaTRIAL-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'SFT Sushka TRIAL'; src: url('./fonts/SFTSushkaTRIAL-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; font-display: swap; }
+
+/* ==========================================================================
    SCHRIFTERIA FINAL PROTOTYPE — MATCHING FIGMA 125:49697
    ========================================================================== */
 :root {
@@ -739,11 +788,7 @@ a:focus-visible {
 }
 
 .style-sample.is-compact {
-  font-stretch: condensed;
-  letter-spacing: -0.025em;
-  display: inline-block;
-  transform: scaleX(0.9);
-  transform-origin: left center;
+  font-family: 'SFT Schrifted Sans Compact', var(--font-sans) !important;
 }
 
 /* Right Column: Black Category Bars + Packages & Variable */
